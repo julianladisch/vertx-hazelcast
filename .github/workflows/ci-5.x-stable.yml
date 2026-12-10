@@ -1,5 +1,6 @@
 name: vertx-hazelcast (5.x-stable)
 on:
+  workflow_dispatch:
   push:
     branches:
       - '5.[0-9]+'
