@@ -21,7 +21,7 @@
   </scm>
 
   <properties>
-    <hazelcast.version>5.6.0</hazelcast.version>
+    <hazelcast.version>5.7.0</hazelcast.version>
     <vertx.surefire.opensModule>ALL-UNNAMED</vertx.surefire.opensModule>
     <vertx.surefire.useModulePath>false</vertx.surefire.useModulePath>
   </properties>
